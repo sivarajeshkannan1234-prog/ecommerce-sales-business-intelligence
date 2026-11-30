@@ -1,0 +1,145 @@
+﻿OrderID,OrderDate,Region,State,City,Latitude,Longitude,Store,Category,Subcategory,Product,Segment,Channel,SalesRep,Quantity,UnitPrice,UnitCost,TargetAmount
+5001,2024-01-07,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Electronics,Displays,Monitor,Corporate,Partner,Meena,8,16434.25,10341.7,137510.75
+5002,2024-01-06,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Furniture,Seating,Office Chair,Consumer,Retail Store,Asha,5,9149.17,6445.74,48482.69
+5003,2024-01-14,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Appliances,Kitchen,Microwave,Small Business,Retail Store,Meena,2,13026.99,8273.22,28638.89
+5004,2024-01-16,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Sports,Fitness,Yoga Mat,Small Business,Retail Store,Divya,1,1306.8,519.88,1385.52
+5005,2024-01-04,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Electronics,Displays,Monitor,Corporate,Partner,Asha,4,16443.17,9875.12,73537.61
+5006,2024-01-09,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Furniture,Seating,Office Chair,Consumer,Online,Arjun,2,8777.14,6372.54,19015.19
+5007,2024-02-29,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Electronics,Audio,Headphones,Corporate,Online,Meena,1,4243.74,2223.26,4608.39
+5008,2024-02-01,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Furniture,Desks,Work Desk,Corporate,Online,Kiran,8,20248.0,12618.12,173140.59
+5009,2024-02-08,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Appliances,Kitchen,Mixer Grinder,Small Business,Retail Store,Divya,6,6136.23,3252.99,38790.66
+5010,2024-02-13,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Sports,Fitness,Dumbbells Set,Consumer,Retail Store,Meena,2,3750.29,2274.82,8006.86
+5011,2024-02-17,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Electronics,Audio,Headphones,Consumer,Retail Store,Ravi,2,4115.85,2302.25,8638.25
+5012,2024-02-22,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Furniture,Desks,Work Desk,Small Business,Online,Meena,8,19070.8,13209.82,160145.07
+5013,2024-03-04,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Electronics,Accessories,Keyboard,Corporate,Retail Store,Arjun,4,1762.62,864.93,7350.61
+5014,2024-03-31,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Furniture,Storage,Bookshelf,Small Business,Online,Divya,8,11953.9,7274.08,105913.28
+5015,2024-03-27,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Appliances,Air Care,Air Purifier,Corporate,Online,Meena,4,16218.25,10876.32,71341.9
+5016,2024-03-10,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Electronics,Computers,Laptop,Corporate,Partner,Kiran,1,59314.94,42790.62,62791.91
+5017,2024-03-09,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Electronics,Accessories,Keyboard,Corporate,Online,Meena,2,1739.69,841.95,3627.01
+5018,2024-03-26,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Furniture,Storage,Bookshelf,Consumer,Partner,Ravi,8,10783.02,7935.31,91812.55
+5019,2024-04-29,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Furniture,Seating,Office Chair,Corporate,Partner,Divya,6,10295.93,6361.78,65367.48
+5020,2024-04-02,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Appliances,Kitchen,Microwave,Corporate,Online,Meena,2,12110.28,8175.25,25433.89
+5021,2024-04-23,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Sports,Fitness,Yoga Mat,Consumer,Retail Store,Asha,4,1143.82,505.02,5108.37
+5022,2024-04-30,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Electronics,Displays,Monitor,Consumer,Partner,Divya,8,16125.83,9549.18,139743.7
+5023,2024-04-07,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Furniture,Seating,Office Chair,Consumer,Online,Asha,8,9136.79,6322.97,78309.73
+5024,2024-04-11,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Appliances,Kitchen,Microwave,Corporate,Retail Store,Meena,6,12101.65,8068.0,80791.16
+5025,2024-05-25,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Furniture,Desks,Work Desk,Consumer,Partner,Arjun,2,17925.58,12071.93,39387.88
+5026,2024-05-16,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Appliances,Kitchen,Mixer Grinder,Corporate,Online,Arjun,3,5204.55,3456.2,16918.32
+5027,2024-05-16,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Sports,Fitness,Dumbbells Set,Small Business,Retail Store,Arjun,3,3729.43,2228.81,12472.38
+5028,2024-05-30,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Electronics,Audio,Headphones,Corporate,Retail Store,Arjun,7,4563.24,2342.49,33382.37
+5029,2024-05-07,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Furniture,Desks,Work Desk,Small Business,Online,Divya,8,20506.96,13076.24,178688.87
+5030,2024-05-10,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Appliances,Kitchen,Mixer Grinder,Small Business,Online,Kiran,4,5401.67,3360.59,23666.69
+5031,2024-06-27,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Furniture,Storage,Bookshelf,Small Business,Retail Store,Divya,8,10900.78,7341.03,91948.24
+5032,2024-06-08,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Appliances,Air Care,Air Purifier,Consumer,Online,Ravi,1,18019.27,11189.9,19870.43
+5033,2024-06-19,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Electronics,Computers,Laptop,Small Business,Retail Store,Meena,4,60732.9,42510.28,268578.28
+5034,2024-06-25,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Electronics,Accessories,Keyboard,Small Business,Online,Asha,1,1959.08,867.77,2109.0
+5035,2024-06-11,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Furniture,Storage,Bookshelf,Consumer,Online,Arjun,4,12453.81,7570.35,54538.43
+5036,2024-06-18,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Appliances,Air Care,Air Purifier,Corporate,Partner,Asha,1,17949.81,10670.19,19035.97
+5037,2024-07-12,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Appliances,Kitchen,Microwave,Consumer,Online,Ravi,7,13076.34,8372.54,97255.8
+5038,2024-07-16,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Sports,Fitness,Yoga Mat,Small Business,Online,Meena,3,1146.34,505.81,3804.96
+5039,2024-07-15,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Electronics,Displays,Monitor,Corporate,Partner,Arjun,2,15786.47,9473.04,33688.55
+5040,2024-07-25,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Furniture,Seating,Office Chair,Corporate,Partner,Ravi,4,9551.72,6066.58,40989.35
+5041,2024-07-13,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Appliances,Kitchen,Microwave,Small Business,Partner,Kiran,2,12577.4,8784.06,27872.48
+5042,2024-07-29,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Sports,Fitness,Yoga Mat,Consumer,Partner,Kiran,6,1208.38,522.58,7580.95
+5043,2024-08-10,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Appliances,Kitchen,Mixer Grinder,Small Business,Partner,Kiran,4,6017.01,3283.13,25976.11
+5044,2024-08-03,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Sports,Fitness,Dumbbells Set,Consumer,Retail Store,Ravi,6,4062.65,2154.87,25548.39
+5045,2024-08-01,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Electronics,Audio,Headphones,Consumer,Partner,Arjun,7,3887.74,2316.56,30412.16
+5046,2024-08-30,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Furniture,Desks,Work Desk,Corporate,Partner,Kiran,3,17961.25,12959.51,60163.26
+5047,2024-08-14,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Appliances,Kitchen,Mixer Grinder,Small Business,Retail Store,Meena,2,6115.79,3435.06,13247.23
+5048,2024-08-09,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Sports,Fitness,Dumbbells Set,Small Business,Partner,Kiran,6,3917.71,2090.4,24468.61
+5049,2024-09-17,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Appliances,Air Care,Air Purifier,Consumer,Partner,Arjun,1,16874.65,11598.62,18058.12
+5050,2024-09-18,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Electronics,Computers,Laptop,Small Business,Online,Ravi,7,67716.95,39145.37,503409.12
+5051,2024-09-18,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Electronics,Accessories,Keyboard,Corporate,Online,Asha,8,1725.49,878.26,14839.85
+5052,2024-09-24,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Furniture,Storage,Bookshelf,Consumer,Retail Store,Kiran,7,10661.66,7742.79,82647.37
+5053,2024-09-19,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Appliances,Air Care,Air Purifier,Consumer,Online,Meena,7,15622.08,11108.2,119508.55
+5054,2024-09-05,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Electronics,Computers,Laptop,Consumer,Online,Meena,5,66182.2,42487.81,362541.22
+5055,2024-10-30,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Sports,Fitness,Yoga Mat,Corporate,Online,Arjun,8,1202.23,505.91,10311.64
+5056,2024-10-09,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Electronics,Displays,Monitor,Corporate,Partner,Arjun,5,14470.68,9808.76,77776.23
+5057,2024-10-18,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Furniture,Seating,Office Chair,Corporate,Partner,Arjun,1,10037.43,6565.82,11055.71
+5058,2024-10-09,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Appliances,Kitchen,Microwave,Corporate,Partner,Arjun,1,12716.94,8589.06,13411.33
+5059,2024-10-20,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Sports,Fitness,Yoga Mat,Small Business,Retail Store,Arjun,8,1334.96,521.24,11572.64
+5060,2024-10-22,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Electronics,Displays,Monitor,Small Business,Partner,Arjun,7,15575.7,10169.79,120527.96
+5061,2024-11-28,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Sports,Fitness,Dumbbells Set,Corporate,Online,Divya,2,3842.92,2150.23,8004.31
+5062,2024-11-18,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Electronics,Audio,Headphones,Consumer,Partner,Meena,1,4355.08,2370.22,4643.48
+5063,2024-11-30,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Furniture,Desks,Work Desk,Corporate,Partner,Asha,5,19243.28,13274.75,102882.14
+5064,2024-11-06,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Appliances,Kitchen,Mixer Grinder,Corporate,Online,Ravi,6,5386.59,3311.3,33780.72
+5065,2024-11-02,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Sports,Fitness,Dumbbells Set,Consumer,Online,Kiran,1,4063.85,2208.75,4244.72
+5066,2024-11-14,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Electronics,Audio,Headphones,Small Business,Retail Store,Kiran,7,3891.82,2212.97,29088.54
+5067,2024-12-27,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Electronics,Computers,Laptop,Small Business,Partner,Arjun,1,66613.84,41280.38,69908.24
+5068,2024-12-25,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Electronics,Accessories,Keyboard,Small Business,Online,Meena,7,1661.57,834.36,13001.91
+5069,2024-12-11,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Furniture,Storage,Bookshelf,Corporate,Retail Store,Kiran,2,11551.17,7729.97,24157.15
+5070,2024-12-22,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Appliances,Air Care,Air Purifier,Small Business,Partner,Arjun,4,18156.17,10807.33,79794.5
+5071,2024-12-25,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Electronics,Computers,Laptop,Small Business,Partner,Divya,4,57086.08,41656.01,242498.99
+5072,2024-12-03,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Electronics,Accessories,Keyboard,Consumer,Online,Ravi,3,1725.54,815.24,5489.49
+5073,2025-01-02,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Electronics,Accessories,Keyboard,Consumer,Partner,Asha,3,1836.07,835.34,5878.34
+5074,2025-01-06,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Furniture,Storage,Bookshelf,Consumer,Retail Store,Asha,1,12307.25,7570.09,13763.8
+5075,2025-01-10,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Appliances,Air Care,Air Purifier,Corporate,Retail Store,Ravi,2,18061.53,11036.57,40342.99
+5076,2025-01-09,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Electronics,Computers,Laptop,Small Business,Retail Store,Ravi,8,66650.61,40839.6,593605.83
+5077,2025-01-02,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Electronics,Accessories,Keyboard,Corporate,Retail Store,Ravi,7,1876.32,874.96,14530.09
+5078,2025-01-23,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Furniture,Storage,Bookshelf,Small Business,Online,Arjun,3,10716.16,7220.32,35982.3
+5079,2025-02-11,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Furniture,Seating,Office Chair,Corporate,Retail Store,Asha,2,10203.58,6410.89,22718.31
+5080,2025-02-08,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Appliances,Kitchen,Microwave,Small Business,Partner,Meena,8,12021.14,8344.7,105000.96
+5081,2025-02-19,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Sports,Fitness,Yoga Mat,Consumer,Partner,Divya,4,1333.19,488.69,5953.59
+5082,2025-02-15,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Electronics,Displays,Monitor,Consumer,Partner,Asha,3,16504.22,9554.64,52135.18
+5083,2025-02-14,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Furniture,Seating,Office Chair,Corporate,Partner,Ravi,7,9586.9,6060.42,70645.02
+5084,2025-02-03,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Appliances,Kitchen,Microwave,Corporate,Partner,Ravi,1,11531.58,8391.86,12138.46
+5085,2025-03-29,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Furniture,Desks,Work Desk,Corporate,Online,Kiran,5,20597.62,12230.57,113459.58
+5086,2025-03-23,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Appliances,Kitchen,Mixer Grinder,Small Business,Online,Divya,6,5825.05,3460.94,37935.54
+5087,2025-03-21,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Sports,Fitness,Dumbbells Set,Consumer,Retail Store,Ravi,8,4011.5,2311.77,35415.72
+5088,2025-03-16,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Electronics,Audio,Headphones,Small Business,Partner,Divya,8,3865.61,2196.8,34125.35
+5089,2025-03-02,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Furniture,Desks,Work Desk,Consumer,Retail Store,Divya,7,20687.82,11977.28,157393.66
+5090,2025-03-08,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Appliances,Kitchen,Mixer Grinder,Consumer,Online,Asha,4,5506.36,3316.82,23273.61
+5091,2025-04-23,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Furniture,Storage,Bookshelf,Corporate,Partner,Asha,4,11629.39,7899.17,48497.73
+5092,2025-04-18,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Appliances,Air Care,Air Purifier,Small Business,Partner,Ravi,8,17005.94,11744.2,144625.59
+5093,2025-04-25,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Electronics,Computers,Laptop,Small Business,Partner,Kiran,3,58917.92,42690.08,194237.42
+5094,2025-04-07,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Electronics,Accessories,Keyboard,Small Business,Online,Divya,7,1924.87,858.96,14688.41
+5095,2025-04-16,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Furniture,Storage,Bookshelf,Small Business,Online,Arjun,4,11523.72,7230.07,50309.09
+5096,2025-04-28,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Appliances,Air Care,Air Purifier,Consumer,Partner,Ravi,6,17554.28,11007.02,116458.92
+5097,2025-05-29,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Appliances,Kitchen,Microwave,Corporate,Partner,Kiran,8,13874.95,8675.78,123562.78
+5098,2025-05-19,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Sports,Fitness,Yoga Mat,Corporate,Online,Divya,6,1133.78,514.65,7352.32
+5099,2025-05-07,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Electronics,Displays,Monitor,Corporate,Retail Store,Ravi,7,16047.29,10286.79,118762.48
+5100,2025-05-12,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Furniture,Seating,Office Chair,Small Business,Partner,Meena,6,9367.82,6564.65,60935.34
+5101,2025-05-18,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Appliances,Kitchen,Microwave,Corporate,Partner,Meena,7,11788.95,8693.3,86188.65
+5102,2025-05-03,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Sports,Fitness,Yoga Mat,Corporate,Retail Store,Asha,5,1280.62,498.09,6989.11
+5103,2025-06-27,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Appliances,Kitchen,Mixer Grinder,Small Business,Retail Store,Kiran,4,5221.44,3280.65,22208.95
+5104,2025-06-14,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Sports,Fitness,Dumbbells Set,Small Business,Partner,Kiran,8,3546.88,2129.03,29802.14
+5105,2025-06-30,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Electronics,Audio,Headphones,Consumer,Online,Asha,4,4386.6,2323.37,18950.74
+5106,2025-06-24,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Furniture,Desks,Work Desk,Consumer,Partner,Arjun,4,20577.74,12314.8,87298.81
+5107,2025-06-04,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Appliances,Kitchen,Mixer Grinder,Consumer,Retail Store,Kiran,2,5626.2,3235.25,12220.38
+5108,2025-06-16,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Sports,Fitness,Dumbbells Set,Corporate,Retail Store,Arjun,4,3874.47,2149.74,17122.85
+5109,2025-07-19,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Appliances,Air Care,Air Purifier,Consumer,Retail Store,Arjun,1,16575.41,11307.25,17550.57
+5110,2025-07-06,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Electronics,Computers,Laptop,Corporate,Online,Ravi,5,69078.08,39209.24,384802.15
+5111,2025-07-29,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Electronics,Accessories,Keyboard,Consumer,Online,Ravi,5,1688.8,829.1,8862.86
+5112,2025-07-08,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Furniture,Storage,Bookshelf,Corporate,Partner,Ravi,3,11035.14,7276.56,35205.3
+5113,2025-07-04,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Appliances,Air Care,Air Purifier,Corporate,Partner,Arjun,3,18034.75,11654.69,59491.23
+5114,2025-07-22,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Electronics,Computers,Laptop,Consumer,Retail Store,Meena,8,63970.16,42561.2,559931.77
+5115,2025-08-27,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Sports,Fitness,Yoga Mat,Consumer,Retail Store,Ravi,3,1138.32,513.02,3717.38
+5116,2025-08-26,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Electronics,Displays,Monitor,Small Business,Online,Asha,2,17342.73,9382.35,36351.87
+5117,2025-08-30,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Furniture,Seating,Office Chair,Consumer,Online,Kiran,2,8970.47,6102.44,19680.92
+5118,2025-08-24,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Appliances,Kitchen,Microwave,Corporate,Partner,Divya,7,13003.16,8604.17,100189.27
+5119,2025-08-19,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Sports,Fitness,Yoga Mat,Corporate,Online,Arjun,1,1220.87,498.79,1295.18
+5120,2025-08-15,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Electronics,Displays,Monitor,Consumer,Retail Store,Ravi,8,15826.67,9539.17,141421.53
+5121,2025-09-07,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Sports,Fitness,Dumbbells Set,Small Business,Retail Store,Asha,6,3816.49,2155.91,24548.25
+5122,2025-09-23,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Electronics,Audio,Headphones,Consumer,Online,Meena,8,4123.51,2421.2,35555.08
+5123,2025-09-11,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Furniture,Desks,Work Desk,Small Business,Retail Store,Asha,6,18393.35,13062.44,121091.47
+5124,2025-09-10,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Appliances,Kitchen,Mixer Grinder,Small Business,Online,Asha,2,6099.72,3396.43,13458.56
+5125,2025-09-08,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Sports,Fitness,Dumbbells Set,Small Business,Partner,Arjun,1,4105.51,2122.1,4546.76
+5126,2025-09-02,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Electronics,Audio,Headphones,Consumer,Partner,Meena,7,4124.11,2386.38,30466.62
+5127,2025-10-30,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Electronics,Computers,Laptop,Consumer,Online,Arjun,5,67520.12,40427.35,355695.29
+5128,2025-10-18,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Electronics,Accessories,Keyboard,Corporate,Retail Store,Arjun,7,1846.4,870.2,14204.48
+5129,2025-10-05,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Furniture,Storage,Bookshelf,Consumer,Online,Divya,4,11848.01,7258.37,52069.27
+5130,2025-10-09,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Appliances,Air Care,Air Purifier,Small Business,Partner,Arjun,3,16879.3,11785.61,55139.55
+5131,2025-10-27,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Electronics,Computers,Laptop,Corporate,Online,Arjun,2,64162.36,39599.79,138144.94
+5132,2025-10-06,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Electronics,Accessories,Keyboard,Consumer,Retail Store,Kiran,8,1953.54,897.77,16350.07
+5133,2025-11-21,South,Tamil Nadu,Chennai,13.0827,80.2707,Chennai T Nagar,Electronics,Displays,Monitor,Small Business,Online,Ravi,3,14755.39,9459.84,48617.92
+5134,2025-11-25,South,Telangana,Hyderabad,17.385,78.4867,Hyderabad Hitech City,Furniture,Seating,Office Chair,Small Business,Retail Store,Kiran,3,9437.11,5965.93,29454.98
+5135,2025-11-07,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Appliances,Kitchen,Microwave,Consumer,Online,Divya,5,13958.51,8365.01,73287.38
+5136,2025-11-26,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Sports,Fitness,Yoga Mat,Consumer,Online,Ravi,8,1285.31,498.9,10872.74
+5137,2025-11-07,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Electronics,Displays,Monitor,Small Business,Online,Arjun,6,15341.95,9684.34,98606.32
+5138,2025-11-02,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Furniture,Seating,Office Chair,Consumer,Online,Kiran,5,9283.63,6208.44,51433.36
+5139,2025-12-23,West,Maharashtra,Mumbai,19.076,72.8777,Mumbai Andheri,Electronics,Audio,Headphones,Corporate,Partner,Divya,6,4036.47,2248.95,25532.29
+5140,2025-12-15,West,Maharashtra,Pune,18.5204,73.8567,Pune Central,Furniture,Desks,Work Desk,Corporate,Retail Store,Meena,6,18559.03,12823.61,123678.76
+5141,2025-12-25,North,Delhi,Delhi,28.6139,77.209,Delhi Connaught Place,Appliances,Kitchen,Mixer Grinder,Corporate,Online,Kiran,6,5587.31,3374.8,36963.06
+5142,2025-12-27,North,Rajasthan,Jaipur,26.9124,75.7873,Jaipur Central,Sports,Fitness,Dumbbells Set,Small Business,Retail Store,Ravi,6,3861.46,2318.34,25282.36
+5143,2025-12-23,East,West Bengal,Kolkata,22.5726,88.3639,Kolkata Park Street,Electronics,Audio,Headphones,Consumer,Retail Store,Ravi,7,4643.18,2325.14,34254.19
+5144,2025-12-29,South,Karnataka,Bengaluru,12.9716,77.5946,Bengaluru Central,Furniture,Desks,Work Desk,Corporate,Online,Divya,4,17037.51,13011.65,71806.17
